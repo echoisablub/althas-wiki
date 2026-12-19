@@ -9,25 +9,28 @@
 ![Althas Map (Wiki).jpg](/img/user/Shared/99%20System/Assets/Althas%20Map%20(Wiki).jpg)
 *Updates itself from the [[Shared/03 World/Althas Map\|party map]] – permanent markings and character positions.*
 
-## The party
-- [[Shared/02 Party/The Party\|The Party]] – who we are and what we're doing
-- Current job: [[Shared/04 Quests & Plans/Quests/Investigation of Kidnapping\|Investigation of Kidnapping]]
+## ⚔️ The party
+**[[Shared/02 Party/The Party\|The Party]]** – who we are and what we're doing · current job: **[[Shared/04 Quests & Plans/Quests/Investigation of Kidnapping\|Investigation of Kidnapping]]** · all faces: **[[Shared/03 World/People\|People]]**
 
-## People
-- [[Shared/03 World/NPCs/Brother Ansel Greywater\|Brother Ansel Greywater]]
-- [[Shared/03 World/NPCs/Clover of Tower\|Clover of Tower]]
+## 🏳️ The five nations
+*Frame: [[Shared/03 World/Five Banners Burning\|Five Banners Burning]]*
 
-## The frame
-- [[Shared/03 World/Five Banners Burning\|Five Banners Burning]]
+```base
+filters:
+  and:
+    - type == "nation"
+    - '!file.path.contains("99 System")'
+views:
+  - type: cards
+    name: The five nations
+    image: note.banner
+    cardSize: 170
+    order:
+      - file.name
+      - government
+```
 
-## The five nations
-- [[Shared/03 World/Factions/Armada\|Armada]]
-- [[Shared/03 World/Factions/Hilltop\|Hilltop]]
-- [[Shared/03 World/Factions/Jesthaen\|Jesthaen]]
-- [[Shared/03 World/Factions/Polaris\|Polaris]]
-- [[Shared/03 World/Factions/Voldaen\|Voldaen]]
-
-## Places
+## 📍 Places
 - [[Shared/03 World/Locations/Aftermath Point\|Aftermath Point]]
 - [[Shared/03 World/Locations/Beacon Heights\|Beacon Heights]]
 - [[Shared/03 World/Locations/Faintwatch\|Faintwatch]]
@@ -61,11 +64,10 @@
 ## 📜 Chronicle
 The whole story in order: **[[Shared/03 World/Chronicle\|Chronicle]]**
 
-## Events
+## 📌 Events
 - [[Shared/03 World/Events/Arranged Marriage\|Arranged Marriage]]
-- [[Test\|Test]]
 
-## Lore
+## 📖 Lore
 - [[Shared/03 World/Lore/Campaign Start\|Campaign Start]]
 - [[Shared/03 World/Lore/The Armistice\|The Armistice]]
 

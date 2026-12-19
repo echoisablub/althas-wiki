@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/shared/03-world/np-cs/clover-of-tower/","tags":["npc"],"dg-note-properties":{"type":"npc","faction":["[[Shared/03 World/Factions/Jesthaen]]"],"location":null,"role":"Kidnapped child of a Jesthaen folk hero","attitude":"neutral","status":"missing","first_seen":null,"tags":["npc"]}}
+{"dg-publish":true,"permalink":"/shared/03-world/np-cs/clover-of-tower/","tags":["npc"],"dg-note-properties":{"type":"npc","portrait":null,"faction":["[[Shared/03 World/Factions/Jesthaen]]"],"location":null,"role":"Kidnapped child of a Jesthaen folk hero","attitude":"neutral","status":"missing","first_seen":null,"tags":["npc"]}}
 ---
 
 # Clover of Tower

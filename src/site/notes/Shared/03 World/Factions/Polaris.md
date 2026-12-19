@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/shared/03-world/factions/polaris/","tags":["nation","faction"],"dg-note-properties":{"type":"nation","government":"Magocracy","allied":[],"friendly":["[[Shared/03 World/Factions/Armada]]","[[Shared/03 World/Factions/Jesthaen]]"],"unfriendly":[],"enemies":["[[Shared/03 World/Factions/Voldaen]]"],"nemeses":["[[Shared/03 World/Factions/Hilltop]]"],"major_objective":null,"minor_objectives":[],"tags":["nation","faction"]}}
+{"dg-publish":true,"permalink":"/shared/03-world/factions/polaris/","tags":["nation","faction"],"dg-note-properties":{"type":"nation","banner":"[[Shared/99 System/Assets/Banners/Polaris Banner.jpg]]","government":"Magocracy","allied":[],"friendly":["[[Shared/03 World/Factions/Armada]]","[[Shared/03 World/Factions/Jesthaen]]"],"unfriendly":[],"enemies":["[[Shared/03 World/Factions/Voldaen]]"],"nemeses":["[[Shared/03 World/Factions/Hilltop]]"],"major_objective":null,"minor_objectives":[],"tags":["nation","faction"]}}
 ---
 
 ![Polaris Banner.jpg\|banner](/img/user/Shared/99%20System/Assets/Banners/Polaris%20Banner.jpg)

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/shared/03-world/factions/jesthaen/","tags":["nation","faction"],"dg-note-properties":{"type":"nation","government":"Republic","allied":["[[Shared/03 World/Factions/Armada]]"],"friendly":["[[Shared/03 World/Factions/Polaris]]"],"unfriendly":[],"enemies":["[[Shared/03 World/Factions/Hilltop]]"],"nemeses":["[[Shared/03 World/Factions/Voldaen]]"],"major_objective":null,"minor_objectives":[],"tags":["nation","faction"]}}
+{"dg-publish":true,"permalink":"/shared/03-world/factions/jesthaen/","tags":["nation","faction"],"dg-note-properties":{"type":"nation","banner":"[[Shared/99 System/Assets/Banners/Jesthaen Banner.jpg]]","government":"Republic","allied":["[[Shared/03 World/Factions/Armada]]"],"friendly":["[[Shared/03 World/Factions/Polaris]]"],"unfriendly":[],"enemies":["[[Shared/03 World/Factions/Hilltop]]"],"nemeses":["[[Shared/03 World/Factions/Voldaen]]"],"major_objective":null,"minor_objectives":[],"tags":["nation","faction"]}}
 ---
 
 ![Jesthaen Banner.jpg\|banner](/img/user/Shared/99%20System/Assets/Banners/Jesthaen%20Banner.jpg)

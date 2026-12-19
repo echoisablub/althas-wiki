@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/shared/03-world/factions/armada/","tags":["nation","faction"],"dg-note-properties":{"type":"nation","government":"Federation of city-states","allied":["[[Shared/03 World/Factions/Jesthaen]]"],"friendly":["[[Shared/03 World/Factions/Polaris]]"],"unfriendly":["[[Shared/03 World/Factions/Voldaen]]"],"enemies":["[[Shared/03 World/Factions/Hilltop]]"],"nemeses":[],"major_objective":null,"minor_objectives":[],"tags":["nation","faction"]}}
+{"dg-publish":true,"permalink":"/shared/03-world/factions/armada/","tags":["nation","faction"],"dg-note-properties":{"type":"nation","banner":"[[Shared/99 System/Assets/Banners/Armada Banner.jpg]]","government":"Federation of city-states","allied":["[[Shared/03 World/Factions/Jesthaen]]"],"friendly":["[[Shared/03 World/Factions/Polaris]]"],"unfriendly":["[[Shared/03 World/Factions/Voldaen]]"],"enemies":["[[Shared/03 World/Factions/Hilltop]]"],"nemeses":[],"major_objective":null,"minor_objectives":[],"tags":["nation","faction"]}}
 ---
 
 ![Armada Banner.jpg\|banner](/img/user/Shared/99%20System/Assets/Banners/Armada%20Banner.jpg)

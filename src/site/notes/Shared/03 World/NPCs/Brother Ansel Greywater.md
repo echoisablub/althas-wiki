@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/shared/03-world/np-cs/brother-ansel-greywater/","tags":["npc"],"dg-note-properties":{"type":"npc","faction":["[[Shared/03 World/Factions/Hilltop]]"],"location":"[[Shared/03 World/Factions/Hilltop]]","role":"Inquisitor","attitude":"neutral","status":"alive","first_seen":null,"tags":["npc"]}}
+{"dg-publish":true,"permalink":"/shared/03-world/np-cs/brother-ansel-greywater/","tags":["npc"],"dg-note-properties":{"type":"npc","portrait":null,"faction":["[[Shared/03 World/Factions/Hilltop]]"],"location":"[[Shared/03 World/Factions/Hilltop]]","role":"Inquisitor","attitude":"neutral","status":"alive","first_seen":null,"tags":["npc"]}}
 ---
 
 # Brother Ansel Greywater
