@@ -59,7 +59,7 @@
 
 ## Events
 - [[Shared/03 World/Events/Arranged Marriage\|Arranged Marriage]]
-- [[Shared/03 World/Events/Test\|Test]]
+- [[Test\|Test]]
 
 ## Lore
 - [[Shared/03 World/Lore/Campaign Start\|Campaign Start]]
