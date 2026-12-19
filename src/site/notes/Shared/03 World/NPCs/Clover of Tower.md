@@ -8,4 +8,4 @@
 **What happened:** kidnapped on the way to the big political wedding ([[Shared/03 World/Events/Arranged Marriage\|Arranged Marriage]]).
 
 ## What the party knows
-- We're investigating it undercover: [[Shared/04 Quests & Items/Quests/Investigation of Kidnapping\|Investigation of Kidnapping]]
+- We're investigating it undercover: [[Shared/04 Quests & Plans/Quests/Investigation of Kidnapping\|Investigation of Kidnapping]]

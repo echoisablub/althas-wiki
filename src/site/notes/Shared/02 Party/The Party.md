@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/shared/02-party/the-party/","tags":["party"],"dg-note-properties":{"type":"party","tags":["party"]}}
 ---
 
-# 🧑‍🤝‍🧑 The Party
+# The Party
 
 | Character | Player | Class | Ancestry · Community | Home |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@
 
 ## What we do
 - Together we run a network for all sorts of things – a grey zone for [[Shared/03 World/Factions/Armada\|Armada]]. Morgo has the ships, Nysa the contacts and information.
-- **Right now:** officially we escort a merchant from Armada – secretly we're investigating the kidnapping of [[Shared/03 World/NPCs/Clover of Tower\|Clover of Tower]] ([[Shared/04 Quests & Items/Quests/Investigation of Kidnapping\|Investigation of Kidnapping]]).
+- **Right now:** officially we escort a merchant from Armada – secretly we're investigating the kidnapping of [[Shared/03 World/NPCs/Clover of Tower\|Clover of Tower]] ([[Shared/04 Quests & Plans/Quests/Investigation of Kidnapping\|Investigation of Kidnapping]]).
 - **Coming up:** the big political wedding, [[Shared/03 World/Events/Arranged Marriage\|Arranged Marriage]] (15–16 Deepfrost, 5 AA).
 
 ## People we know
@@ -22,4 +22,4 @@
 
 ---
 > [!danger]- 🔒 Secrets – don't look
-> There is a page with the characters' secrets for the DM. It's not hidden, but please **don't read it** unless it's your own character: [[Shared/07 Secrets/Secrets – don't look\|Secrets – don't look]]
+> There is a page with the characters' secrets for the DM. It's not hidden, but please **don't read it** unless it's your own character: [[Shared/99 System/Secrets/Secrets – don't look\|Secrets – don't look]]

@@ -4,4 +4,4 @@
 
 # Campaign start – 1 Deepfrost, 5 AA
 
-Five years into the armistice. Our party sets out escorting a merchant from [[Shared/03 World/Factions/Armada\|Armada]] – and secretly investigating the kidnapping ([[Shared/04 Quests & Items/Quests/Investigation of Kidnapping\|Investigation of Kidnapping]]).
+Five years into the armistice. Our party sets out escorting a merchant from [[Shared/03 World/Factions/Armada\|Armada]] – and secretly investigating the kidnapping ([[Shared/04 Quests & Plans/Quests/Investigation of Kidnapping\|Investigation of Kidnapping]]).

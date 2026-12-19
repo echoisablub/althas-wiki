@@ -4,7 +4,7 @@
 
 # Arranged marriage
 
-The big political wedding – **Clover of Tower**, child of a folk hero of [[Shared/03 World/Factions/Jesthaen\|Jesthaen]], was on the way to it when she was kidnapped. See [[Shared/04 Quests & Items/Quests/Investigation of Kidnapping\|Investigation of Kidnapping]].
+The big political wedding – **Clover of Tower**, child of a folk hero of [[Shared/03 World/Factions/Jesthaen\|Jesthaen]], was on the way to it when she was kidnapped. See [[Shared/04 Quests & Plans/Quests/Investigation of Kidnapping\|Investigation of Kidnapping]].
 
 - **Importance:** high – high society meeting
 - **When:** 15–16 Deepfrost, 5 AA
