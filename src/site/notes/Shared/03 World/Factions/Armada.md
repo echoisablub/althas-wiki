@@ -21,18 +21,19 @@ Pirates-turned-merchants. Trade with everyone, loyal to profit.
 - 
 
 ## People
-```base
-filters:
-  and:
-    - '!file.path.contains("99 System/Templates")'
-    - type == "npc"
-    - faction.contains(link("Armada"))
-views:
-  - type: table
-    name: NPCs from Armada
-    order:
-      - file.name
-      - role
-      - attitude
-      - status
-```
+> [!people]- NPCs from Armada (table – works in Obsidian)
+> ```base
+> filters:
+>   and:
+>     - '!file.path.contains("99 System/Templates")'
+>     - type == "npc"
+>     - faction.contains(link("Armada"))
+> views:
+>   - type: table
+>     name: NPCs from Armada
+>     order:
+>       - file.name
+>       - role
+>       - attitude
+>       - status
+> ```

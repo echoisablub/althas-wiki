@@ -21,18 +21,19 @@ Progress-focused magocracy; ideological rival of Voldaen.
 - 
 
 ## People
-```base
-filters:
-  and:
-    - '!file.path.contains("99 System/Templates")'
-    - type == "npc"
-    - faction.contains(link("Polaris"))
-views:
-  - type: table
-    name: NPCs from Polaris
-    order:
-      - file.name
-      - role
-      - attitude
-      - status
-```
+> [!people]- NPCs from Polaris (table – works in Obsidian)
+> ```base
+> filters:
+>   and:
+>     - '!file.path.contains("99 System/Templates")'
+>     - type == "npc"
+>     - faction.contains(link("Polaris"))
+> views:
+>   - type: table
+>     name: NPCs from Polaris
+>     order:
+>       - file.name
+>       - role
+>       - attitude
+>       - status
+> ```

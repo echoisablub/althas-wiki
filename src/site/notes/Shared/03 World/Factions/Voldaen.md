@@ -21,18 +21,19 @@ Proud traditional monarchy, shaken by Jesthaen's secession. Founded by the dwarv
 - 
 
 ## People
-```base
-filters:
-  and:
-    - '!file.path.contains("99 System/Templates")'
-    - type == "npc"
-    - faction.contains(link("Voldaen"))
-views:
-  - type: table
-    name: NPCs from Voldaen
-    order:
-      - file.name
-      - role
-      - attitude
-      - status
-```
+> [!people]- NPCs from Voldaen (table – works in Obsidian)
+> ```base
+> filters:
+>   and:
+>     - '!file.path.contains("99 System/Templates")'
+>     - type == "npc"
+>     - faction.contains(link("Voldaen"))
+> views:
+>   - type: table
+>     name: NPCs from Voldaen
+>     order:
+>       - file.name
+>       - role
+>       - attitude
+>       - status
+> ```

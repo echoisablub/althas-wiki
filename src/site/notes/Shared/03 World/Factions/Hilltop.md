@@ -21,18 +21,19 @@ Rich theocracy with a monopoly on access to the gods; holdings in settlements ac
 - 
 
 ## People
-```base
-filters:
-  and:
-    - '!file.path.contains("99 System/Templates")'
-    - type == "npc"
-    - faction.contains(link("Hilltop"))
-views:
-  - type: table
-    name: NPCs from Hilltop
-    order:
-      - file.name
-      - role
-      - attitude
-      - status
-```
+> [!people]- NPCs from Hilltop (table – works in Obsidian)
+> ```base
+> filters:
+>   and:
+>     - '!file.path.contains("99 System/Templates")'
+>     - type == "npc"
+>     - faction.contains(link("Hilltop"))
+> views:
+>   - type: table
+>     name: NPCs from Hilltop
+>     order:
+>       - file.name
+>       - role
+>       - attitude
+>       - status
+> ```

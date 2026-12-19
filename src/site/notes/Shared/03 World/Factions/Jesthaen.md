@@ -21,18 +21,19 @@ Young republic that seceded from Voldaen in a bloody revolution.
 - 
 
 ## People
-```base
-filters:
-  and:
-    - '!file.path.contains("99 System/Templates")'
-    - type == "npc"
-    - faction.contains(link("Jesthaen"))
-views:
-  - type: table
-    name: NPCs from Jesthaen
-    order:
-      - file.name
-      - role
-      - attitude
-      - status
-```
+> [!people]- NPCs from Jesthaen (table – works in Obsidian)
+> ```base
+> filters:
+>   and:
+>     - '!file.path.contains("99 System/Templates")'
+>     - type == "npc"
+>     - faction.contains(link("Jesthaen"))
+> views:
+>   - type: table
+>     name: NPCs from Jesthaen
+>     order:
+>       - file.name
+>       - role
+>       - attitude
+>       - status
+> ```
