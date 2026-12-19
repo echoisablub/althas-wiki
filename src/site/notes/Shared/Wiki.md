@@ -8,6 +8,14 @@
 
 ![Althas Map.png](/img/user/Shared/99%20System/Assets/Althas%20Map.png)
 
+## The party
+- [[Shared/02 Party/The Party\|The Party]] – who we are and what we're doing
+- Current job: [[Shared/04 Quests & Items/Quests/Investigation of Kidnapping\|Investigation of Kidnapping]]
+
+## People
+- [[Shared/03 World/NPCs/Brother Ansel Greywater\|Brother Ansel Greywater]]
+- [[Shared/03 World/NPCs/Clover of Tower\|Clover of Tower]]
+
 ## The frame
 - [[Shared/03 World/Five Banners Burning\|Five Banners Burning]]
 
@@ -58,4 +66,7 @@
 - [[Shared/03 World/Lore/The Armistice\|The Armistice]]
 
 ---
+> [!danger]- 🔒 Secrets – don't look
+> For the DM and your own character only: [[Shared/07 Secrets/Secrets – don't look\|Secrets – don't look]]
+
 *Updated from our Obsidian vault.*
