@@ -6,7 +6,8 @@
 
 > Shared campaign wiki for our Daggerheart group. Five years into an armistice, the five nations of Althas maneuver for advantage – and we're caught in the middle.
 
-![Althas Map.png](/img/user/Shared/99%20System/Assets/Althas%20Map.png)
+![Althas Map (Wiki).jpg](/img/user/Shared/99%20System/Assets/Althas%20Map%20(Wiki).jpg)
+*Updates itself from the [[Shared/03 World/Althas Map\|party map]] – permanent markings and character positions.*
 
 ## The party
 - [[Shared/02 Party/The Party\|The Party]] – who we are and what we're doing
@@ -56,6 +57,9 @@
 - [[Shared/03 World/Locations/Three Points\|Three Points]]
 - [[Shared/03 World/Locations/Towers' Outpost\|Towers' Outpost]]
 - [[Shared/03 World/Locations/Towers' Triumph\|Towers' Triumph]]
+
+## 📜 Chronicle
+The whole story in order: **[[Shared/03 World/Chronicle\|Chronicle]]**
 
 ## Events
 - [[Shared/03 World/Events/Arranged Marriage\|Arranged Marriage]]
