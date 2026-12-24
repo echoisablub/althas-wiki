@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/shared/03-world/factions/hilltop/","tags":["nation","faction"],"dg-note-properties":{"type":"nation","banner":"[[Shared/99 System/Assets/Banners/Hilltop Banner.jpg]]","government":"Theocracy","allied":["[[Shared/03 World/Factions/Voldaen]]"],"friendly":[],"unfriendly":[],"enemies":["[[Shared/03 World/Factions/Armada]]","[[Shared/03 World/Factions/Jesthaen]]"],"nemeses":["[[Shared/03 World/Factions/Polaris]]"],"major_objective":null,"minor_objectives":[],"tags":["nation","faction"]}}
+{"dg-publish":true,"permalink":"/shared/03-world/factions/hilltop/","tags":["nation","faction"],"dg-note-properties":{"type":"nation","banner":"[[Shared/99 System/Assets/Banners/Hilltop Banner.jpg]]","government":"Theocracy","allied":["[[Shared/03 World/Factions/Voldaen]]"],"friendly":[],"unfriendly":[],"enemies":["[[Shared/03 World/Factions/Armada]]","[[Shared/03 World/Factions/Jesthaen]]"],"nemeses":["[[Shared/03 World/Factions/Polaris]]"],"major_objective":null,"minor_objectives":[],"tags":["nation","faction"],"tension":4}}
 ---
 
 ![Hilltop Banner.jpg\|banner](/img/user/Shared/99%20System/Assets/Banners/Hilltop%20Banner.jpg)
