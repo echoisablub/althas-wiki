@@ -1,0 +1,9 @@
+{
+  "id": "althas-map",
+  "name": "Althas",
+  "version": "1.2.0",
+  "minAppVersion": "1.6.0",
+  "description": "Campaign companion for our Daggerheart group: shared map, pretty note headers, dashboards, live notes → session notes, auto-filled properties.",
+  "author": "echoisablub",
+  "isDesktopOnly": false
+}
