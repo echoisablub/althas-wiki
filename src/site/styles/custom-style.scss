@@ -24,7 +24,7 @@ body {
   /* nation banners (![[X Banner.jpg|banner]]) */
   main.content img[alt$="banner"] {
     width: 100% !important; max-width: 100%;
-    height: 190px; object-fit: cover; object-position: center 30%;
+    height: clamp(200px, 34vw, 340px); object-fit: cover; object-position: center;
     border-radius: var(--althas-radius);
     box-shadow: var(--althas-shadow);
   }
