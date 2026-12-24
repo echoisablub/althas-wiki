@@ -79,4 +79,16 @@ body {
 
   /* callouts a little rounder */
   .callout { border-radius: var(--althas-radius); }
+
+  /* lists from bases (places, people, events) in columns */
+  .obsidian-base-list { columns: 3 190px; column-gap: 2rem; padding-left: 1.2rem; }
+  .obsidian-base-list li { break-inside: avoid; margin: .15rem 0; }
+  .obsidian-base-list li::marker { color: var(--text-accent); }
+
+  /* start page: the intro quote as a lead paragraph */
+  main.content > blockquote:first-of-type { border-left: 3px solid var(--text-accent); border-radius: 0 var(--althas-radius) var(--althas-radius) 0; font-size: 1.08em; padding: .8rem 1.1rem; }
+
+  /* links feel clickable */
+  main.content a.internal-link { text-decoration: none; border-bottom: 1px dashed color-mix(in srgb, var(--text-accent) 55%, transparent); }
+  main.content a.internal-link:hover { border-bottom-style: solid; }
 }
