@@ -1,7 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/shared/03-world/five-banners-burning/","tags":["frame"],"dg-note-properties":{"type":"frame","designer":"Mike Underwood","complexity":"2","tone":["Adventurous","Dramatic","Intimate","Political","Serious","Sweeping"],"themes":["Divided Loyalties","The Nature of Power","The Price of Ambition","Tradition vs. Innovation"],"tags":["frame"]}}
+{"dg-publish":true,"permalink":"/shared/03-world/five-banners-burning/","tags":["frame"],"dg-note-properties":{"type":"frame","banner":"[[Shared/99 System/Assets/Banners/Five Banners Banner.jpg]]","designer":"Mike Underwood","complexity":"2","tone":["Adventurous","Dramatic","Intimate","Political","Serious","Sweeping"],"themes":["Divided Loyalties","The Nature of Power","The Price of Ambition","Tradition vs. Innovation"],"tags":["frame"]}}
 ---
 
+![Five Banners Banner.jpg\|banner](/img/user/Shared/99%20System/Assets/Banners/Five%20Banners%20Banner.jpg)
 # Five Banners Burning
 
 Long-brewing tensions between rival nations threaten all-out war on the continent of **Althas**. Five nations, once under one banner, send agents to strengthen alliances, sabotage foes and tip the balance of power.

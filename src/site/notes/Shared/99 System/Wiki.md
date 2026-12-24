@@ -1,7 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/shared/99-system/wiki/","tags":["wiki","gardenEntry"],"dg-note-properties":{"type":"wiki-home","tags":["wiki","gardenEntry"]}}
+{"dg-publish":true,"permalink":"/shared/99-system/wiki/","tags":["wiki","gardenEntry"],"dg-note-properties":{"type":"wiki-home","banner":"[[Shared/99 System/Assets/Banners/Althas Banner.jpg]]","tags":["wiki","gardenEntry"]}}
 ---
 
+![Althas Banner.jpg\|banner](/img/user/Shared/99%20System/Assets/Banners/Althas%20Banner.jpg)
 # Die Gruppe – Five Banners Burning
 
 > Shared campaign wiki for our Daggerheart group. Five years into an armistice, the five nations of Althas maneuver for advantage – and we're caught in the middle.
@@ -9,10 +10,10 @@
 ![Althas Map (Wiki).jpg](/img/user/Shared/99%20System/Assets/Althas%20Map%20(Wiki).jpg)
 *Updates itself from the [[Shared/03 World/Althas Map\|party map]] – permanent markings and character positions.*
 
-## ⚔️ The party
+## The party
 **[[Shared/02 Party/The Party\|The Party]]** – who we are and what we're doing · current job: **[[Shared/04 Quests & Plans/Quests/Investigation of Kidnapping\|Investigation of Kidnapping]]** · all faces: **[[Shared/03 World/People\|People]]**
 
-## 🏳️ The five nations
+## The five nations
 *Frame: [[Shared/03 World/Five Banners Burning\|Five Banners Burning]]*
 
 ```base
@@ -30,49 +31,70 @@ views:
       - government
 ```
 
-## 📍 Places
-- [[Shared/03 World/Locations/Aftermath Point\|Aftermath Point]]
-- [[Shared/03 World/Locations/Beacon Heights\|Beacon Heights]]
-- [[Shared/03 World/Locations/Faintwatch\|Faintwatch]]
-- [[Shared/03 World/Locations/Firebrand Bay\|Firebrand Bay]]
-- [[Shared/03 World/Locations/Galdo's Teeth\|Galdo's Teeth]]
-- [[Shared/03 World/Locations/Hurricane Keep\|Hurricane Keep]]
-- [[Shared/03 World/Locations/Kayji's Respite\|Kayji's Respite]]
-- [[Shared/03 World/Locations/Lightning Valley\|Lightning Valley]]
-- [[Shared/03 World/Locations/Lonely Vigil\|Lonely Vigil]]
-- [[Shared/03 World/Locations/Mount Arvold\|Mount Arvold]]
-- [[Shared/03 World/Locations/New Voldhaven\|New Voldhaven]]
-- [[Shared/03 World/Locations/Parlay Point\|Parlay Point]]
-- [[Shared/03 World/Locations/Primordial's Scream\|Primordial's Scream]]
-- [[Shared/03 World/Locations/Queenbreaker Field\|Queenbreaker Field]]
-- [[Shared/03 World/Locations/Roseport\|Roseport]]
-- [[Shared/03 World/Locations/Solace\|Solace]]
-- [[Shared/03 World/Locations/Stonelayer Isle\|Stonelayer Isle]]
-- [[Shared/03 World/Locations/Sunset Cove\|Sunset Cove]]
-- [[Shared/03 World/Locations/The Blessed Fields\|The Blessed Fields]]
-- [[Shared/03 World/Locations/The Bloodpeaks\|The Bloodpeaks]]
-- [[Shared/03 World/Locations/The Breakwater Sound\|The Breakwater Sound]]
-- [[Shared/03 World/Locations/The Knifespire Mountains\|The Knifespire Mountains]]
-- [[Shared/03 World/Locations/The Last Fortress\|The Last Fortress]]
-- [[Shared/03 World/Locations/The Mesmer Mountains\|The Mesmer Mountains]]
-- [[Shared/03 World/Locations/The Sempiternal Woods\|The Sempiternal Woods]]
-- [[Shared/03 World/Locations/The Shimmerlake\|The Shimmerlake]]
-- [[Shared/03 World/Locations/Three Points\|Three Points]]
-- [[Shared/03 World/Locations/Towers' Outpost\|Towers' Outpost]]
-- [[Shared/03 World/Locations/Towers' Triumph\|Towers' Triumph]]
+## People we've met
+```base
+filters:
+  and:
+    - type == "npc"
+    - '!file.path.contains("99 System")'
+views:
+  - type: list
+    name: People
+    order:
+      - file.name
+```
+→ with faces: **[[Shared/03 World/People\|People]]**
 
-## 📜 Chronicle
+## Places
+```base
+filters:
+  and:
+    - type == "location"
+    - '!file.path.contains("99 System")'
+views:
+  - type: list
+    name: Places
+    sort:
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+```
+
+## Chronicle
 The whole story in order: **[[Shared/03 World/Chronicle\|Chronicle]]**
 
-## 📌 Events
-- [[Shared/03 World/Events/Arranged Marriage\|Arranged Marriage]]
+## Events
+```base
+filters:
+  and:
+    - type == "event"
+    - '!file.path.contains("99 System")'
+views:
+  - type: list
+    name: Events
+    sort:
+      - property: fc-date
+        direction: ASC
+    order:
+      - file.name
+```
 
-## 📖 Lore
-- [[Shared/03 World/Lore/Campaign Start\|Campaign Start]]
-- [[Shared/03 World/Lore/The Armistice\|The Armistice]]
+## Lore
+```base
+filters:
+  and:
+    - type == "lore"
+    - '!file.path.contains("99 System")'
+views:
+  - type: list
+    name: Lore
+    order:
+      - file.name
+```
 
 ---
-> [!danger]- 🔒 Secrets – don't look
+> [!danger]- Secrets – don't look
 > For the DM and your own character only: [[Shared/99 System/Secrets/Secrets – don't look\|Secrets – don't look]]
 
-*Updated from our Obsidian vault.*
+*Updated from our Obsidian vault.* · Banners: 19th-century paintings, public domain – [[Shared/99 System/Assets/Banners/Banner credits\|Banner credits]]

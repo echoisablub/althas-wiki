@@ -1,13 +1,14 @@
 ---
-{"dg-publish":true,"permalink":"/shared/99-system/secrets/secrets-don-t-look/","hideInGraph":true,"tags":["secrets"],"dg-note-properties":{"type":"secrets","tags":["secrets"]}}
+{"dg-publish":true,"permalink":"/shared/99-system/secrets/secrets-don-t-look/","hideInGraph":true,"tags":["secrets"],"dg-note-properties":{"type":"secrets","banner":"[[Shared/99 System/Assets/Banners/Alchemist Banner.jpg]]","tags":["secrets"]}}
 ---
 
-# 🔒 Secrets – don't look
+![Alchemist Banner.jpg\|banner](/img/user/Shared/99%20System/Assets/Banners/Alchemist%20Banner.jpg)
+# Secrets – don't look
 
 > [!danger] Spoilers for the DM
 > This page is for the **DM** and for **each player's own section only**. You *can* read it – please don't. Click a section open only if it's your character.
 
-> [!danger]- 🃏 Nysa (Luca) – secrets & backstory
+> [!danger]- Nysa (Luca) – secrets & backstory
 > **Origin.** Grew up in the harbour alleys of an [[Shared/03 World/Factions/Armada\|Armada]] port city, Slyborne quarter. At twelve she ran errands for **Mama Corvessa**, an old fence who kept a book – not of money, but of who owes whom.
 >
 > **The war.** Sold information to both sides. She sold a [[Shared/03 World/Factions/Hilltop\|Hilltop]] agent the location of a rebel hideout – afterwards there was a **massacre**, and the war got harder. She never found out whether her information caused it, and never dared to ask.
@@ -25,8 +26,8 @@
 >
 > **Player wishes (Luca):** focus on favours, debts and information. No bounty or open manhunt – Hilltop is uncomfortable, not forbidden.
 
-> [!danger]- 🔥 Morgo Amon (Paul)
+> [!danger]- Morgo Amon (Paul)
 > *Paul can add Morgo's secrets here – or keep them with the DM privately.*
 
-> [!danger]- 🐸 Pulke (Jonas)
+> [!danger]- Pulke (Jonas)
 > *Jonas can add Pulke's secrets here – or keep them with the DM privately.*

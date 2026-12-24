@@ -1,8 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/shared/03-world/people/","tags":["people"],"dg-note-properties":{"type":"index","tags":["people"]}}
+{"dg-publish":true,"permalink":"/shared/03-world/people/","tags":["people"],"dg-note-properties":{"type":"index","banner":"[[Shared/99 System/Assets/Banners/People Banner.jpg]]","tags":["people"],"cssclasses":["dashboard"]}}
 ---
 
-# 👥 People of Althas
+![People Banner.jpg\|banner](/img/user/Shared/99%20System/Assets/Banners/People%20Banner.jpg)
+# People of Althas
 
 ## The party
 ```base
@@ -28,6 +29,7 @@ views:
 filters:
   and:
     - type == "npc"
+    - file.path.contains("03 World")
     - '!file.path.contains("99 System")'
 views:
   - type: cards
