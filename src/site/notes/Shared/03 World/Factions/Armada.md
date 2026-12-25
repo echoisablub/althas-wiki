@@ -21,7 +21,7 @@ Pirates-turned-merchants. Trade with everyone, loyal to profit.
 - 
 
 ## People
-> [!people]- NPCs from Armada (table – works in Obsidian)
+> [!people]- NPCs from Armada
 > ```base
 > filters:
 >   and:

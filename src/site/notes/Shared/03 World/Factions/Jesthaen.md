@@ -21,7 +21,7 @@ Young republic that seceded from Voldaen in a bloody revolution.
 - 
 
 ## People
-> [!people]- NPCs from Jesthaen (table – works in Obsidian)
+> [!people]- NPCs from Jesthaen
 > ```base
 > filters:
 >   and:

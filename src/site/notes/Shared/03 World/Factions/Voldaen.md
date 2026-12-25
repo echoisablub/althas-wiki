@@ -21,7 +21,7 @@ Proud traditional monarchy, shaken by Jesthaen's secession. Founded by the dwarv
 - 
 
 ## People
-> [!people]- NPCs from Voldaen (table – works in Obsidian)
+> [!people]- NPCs from Voldaen
 > ```base
 > filters:
 >   and:

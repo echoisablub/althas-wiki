@@ -21,7 +21,7 @@ Rich theocracy with a monopoly on access to the gods; holdings in settlements ac
 - 
 
 ## People
-> [!people]- NPCs from Hilltop (table – works in Obsidian)
+> [!people]- NPCs from Hilltop
 > ```base
 > filters:
 >   and:
