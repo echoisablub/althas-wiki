@@ -3,6 +3,7 @@ function userMarkdownSetup(md) {
   // Feel free to add any plugin you want here instead of /.eleventy.js
 }
 function userEleventySetup(eleventyConfig) {
+  require("./althas")(eleventyConfig);
   // The eleventyConfig parameter stands for the the config instantiated in /.eleventy.js.
   // Feel free to add any plugin you want here instead of /.eleventy.js
 }

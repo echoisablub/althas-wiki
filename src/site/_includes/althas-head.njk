@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="{{ meta.mainLanguage }}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if isHome %}Die Gruppe: Five Banners Burning{% else %}{{ althasTitle or title or page.fileSlug }}, Althas wiki{% endif %}</title>
+{% set d = content | hideDataview | link | althasDescription %}{% if d %}<meta name="description" content="{{ d }}">{% endif %}
+<meta name="theme-color" content="#12181f">
+<link rel="icon" href="/althas/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/althas/fonts/grenze-gotisch-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/althas/althas.css?v={{ meta.buildDate | isoDate }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><a class="brand" href="/"><img src="/althas/mark.svg" width="30" height="30" alt=""><span>Die Gruppe</span></a>
+<nav aria-label="Pages"><a href="/#party">Party</a><a href="/shared/03-world/people/">People</a><a href="/places/">Places</a><a href="/shared/03-world/chronicle/">Story</a><a href="/#map">Map</a></nav>
+<button class="find" type="button" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span>Search</span></button></header>
+<main id="main">

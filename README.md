@@ -242,3 +242,6 @@ You can override the base Obsidian theme color variables directly:
 | `--dg-transclusion-padding` | `8px` | Transclusion container padding |
 | `--dg-external-link-icon-size` | `13px` | External link icon size |
 | `--dg-external-link-padding` | `16px` | External link right padding |
+
+## The look of this wiki
+The pages are put together in `src/helpers/althas.js`; styles, fonts (SIL Open Font License) and pictures are in `src/site/althas/`. The frame around every page is `src/site/_includes/althas-head.njk` and `althas-foot.njk`. If the Digital Garden template is ever updated, keep our versions of `src/site/_includes/layouts/index.njk`, `layouts/note.njk`, `src/site/404.njk` and `src/helpers/userSetup.js`.
