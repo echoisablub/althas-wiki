@@ -20,7 +20,3 @@
 - [[Shared/03 World/NPCs/Brother Ansel Greywater\|Brother Ansel Greywater]] – inquisitor from [[Shared/03 World/Factions/Hilltop\|Hilltop]]
 - [[Shared/03 World/NPCs/Clover of Tower\|Clover of Tower]] – kidnapped
 - The merchant we escort – *name to come*
-
----
-> [!danger]- Secrets – don't look
-> There is a page with the characters' secrets for the DM. It's not hidden, but please **don't read it** unless it's your own character: [[Shared/99 System/Secrets/Secrets – don't look\|Secrets – don't look]]

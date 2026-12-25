@@ -94,7 +94,4 @@ views:
 ```
 
 ---
-> [!danger]- Secrets – don't look
-> For the DM and your own character only: [[Shared/99 System/Secrets/Secrets – don't look\|Secrets – don't look]]
-
 *Updated from our Obsidian vault.* · Banners: 19th-century paintings, public domain – [[Shared/99 System/Assets/Banners/Banner credits\|Banner credits]]
