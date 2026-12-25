@@ -19,6 +19,9 @@ const target = (x) => { const m = String(x).match(/\[\[([^\]|]+)/); return m ? m
 const cap = (s) => String(s).charAt(0).toUpperCase() + String(s).slice(1);
 
 module.exports = function (site) {
+  // Updates of the Digital Garden template put their own page layouts back. Ours are kept in src/site/althas/layouts and win on every build.
+  for (const [from, to] of [["index", "_includes/layouts/index"], ["note", "_includes/layouts/note"], ["404", "404"]]) fs.copyFileSync(path.join(process.cwd(), `src/site/althas/layouts/${from}.njk.tpl`), path.join(process.cwd(), `src/site/${to}.njk`));
+
   const root = path.join(process.cwd(), "src/site");
   const text = (html) => parse(html || "").textContent.replace(/\s+/g, " ").trim();
 
